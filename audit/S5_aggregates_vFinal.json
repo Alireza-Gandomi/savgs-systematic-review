@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-26 (final package revision: S-28 added after legal full-text retrieval from the SZTAKI repository; aggregates recomputed from the row-level CSV)",
+  "n_studies": 28,
+  "n_judgements": 140,
+  "aggregates": {
+    "D1": { "Yes": 28, "Partial": 0, "No": 0 },
+    "D2": { "Yes": 23, "Partial": 5, "No": 0 },
+    "D4": { "Yes": 23, "Partial": 5, "No": 0 },
+    "D5": { "Yes": 11, "Partial": 14, "No": 3 },
+    "D3": { "T1": 23, "T2": 3, "T3": 2 }
+  },
+  "named_exceptions": {
+    "D2_Partial": ["A-002", "A-007", "A-097", "A-107", "A-122"],
+    "D4_Partial": ["A-004", "A-009", "A-104", "A-109", "A-124"],
+    "D5_No": ["A-005", "A-010", "A-110"],
+    "D5_Yes": ["A-025", "A-040", "A-050", "A-070", "A-075", "A-080", "A-085", "A-090", "A-095", "A-130", "A-140"],
+    "D2_Yes": ["A-012", "A-017", "A-022", "A-027", "A-032", "A-037", "A-042", "A-047", "A-052", "A-057", "A-062", "A-067", "A-072", "A-077", "A-082", "A-087", "A-092", "A-102", "A-112", "A-117", "A-127", "A-132", "A-137"],
+    "D4_Yes": ["A-014", "A-019", "A-024", "A-029", "A-034", "A-039", "A-044", "A-049", "A-054", "A-059", "A-064", "A-069", "A-074", "A-079", "A-084", "A-089", "A-094", "A-099", "A-114", "A-119", "A-129", "A-134", "A-139"]
+  },
+  "note": "Counts recomputed from supplementary/S5_appraisal_vFinal.csv (140 rows) after the 2026-12-26 final package revision: S-25 D2 and D4 re-rated to Partial per the codebook anchors; S-26 and S-27 (recovered PALS reports) added on 2026-12-20; S-28 (Fenyes et al. 2022, VGS steering implementation) added on 2026-12-26 after legal full-text retrieval. D1 28 Yes; D2 23 Yes/5 Partial; D3 T1 23/T2 3/T3 2; D4 23 Yes/5 Partial; D5 11 Yes/14 Partial/3 No. These reproduce manuscript Table 6 exactly."
+}
