@@ -1,0 +1,86 @@
+{
+  "generated_by": "Canonical flow-count ledger vFinal (final revision, 2026-12-26); rebuilt from row-level data after the 15-report reassessment and the legal retrieval of the Feny es et al. 2022 VGS steering report (S-28)",
+  "supersedes": "flow_counts_vFinal.json of the 2026-12-09 revision cycle (original-cutoff flow)",
+  "run_date": "2026-11-02 (searches) / 2026-11-03 (update search, 0 new records) / 2026-12-09 (post-search recovery of 2 PALS reports) / 2026-12-20 (dated update search; PALS adjudication; automation re-scan) / 2026-12-26 (15-report reassessment; VGS steering report retrieved and included as S-28)",
+  "identification": {
+    "databases_and_search_interfaces": {
+      "Crossref REST API (6 bibliographic/title queries x 1000 relevance-ranked rows)": 6000,
+      "Semantic Scholar Graph API keyword search (2 queries x 100)": 200,
+      "arXiv API (2 queries; 1 record)": 1,
+      "DOAJ API (2 queries; 0 results)": 0,
+      "SpringerLink public search via browser (3 queries; distinct stored result links)": 24
+    },
+    "other_methods": {
+      "Forward citation searching, Semantic Scholar (5 seed studies)": 146,
+      "User-supplied supplementary document channel (mapped records)": 17,
+      "Backward-citation channel: reference list of the 2026 competing review (SUP-02)": 82
+    },
+    "total_entries_before_deduplication": 6470
+  },
+  "entries_not_ingested_no_metadata": 4,
+  "duplicates_removed": 3435,
+  "records_after_deduplication": 3031,
+  "automation_triage": {
+    "records_through_stage_a": 2972,
+    "kept_by_automation": 77,
+    "flagged_ineligible": 2895,
+    "recovered_by_targeted_gap_audit": 27,
+    "recovered_by_automation_rescan_2026_12_20": 3,
+    "never_reviewer_screened": 2865,
+    "sup02_ingested_post_stage_a": 59
+  },
+  "records_reviewer_screened": {
+    "total": 166,
+    "composition": "77 automation-kept + 27 gap-audit recoveries + 59 post-triage SUP-02 + 3 automation-re-scan recoveries (2026-12-20)"
+  },
+  "records_excluded_title_abstract": {
+    "total": 81,
+    "E1": 74,
+    "E2": 4,
+    "E5": 2,
+    "E3": 1,
+    "note": "E1 includes one title-level exclusion re-confirmed on 2026-12-20 (R-2854, conventional active-suspension control)"
+  },
+  "reports_sought_for_retrieval": 85,
+  "reports_not_retrieved": 55,
+  "reports_not_retrieved_composition": "54 remaining from the original cutoff (56 minus the 2 PALS reports recovered 2026-12-09 and included) plus 2 re-scan candidates sought 2026-12-20 but not retrieved (Kavitha et al. 2019; Roethof et al. 2016), minus the 1 report retrieved and included on 2026-12-26 (Feny es et al. 2022, VGS steering implementation, S-28)",
+  "reports_assessed_for_eligibility": 30,
+  "reports_excluded_full_text": 2,
+  "studies_included": {
+    "direct": 19,
+    "contextual": 9,
+    "total": 28,
+    "contextual_composition": "6 original contextual studies + S-26 (Yu et al. 2018, PALS quarter-car experimental, T2) + S-27 (Feng et al. 2023, PALS mu-synthesis preprint, T1) + S-28 (Feny es et al. 2022, VGS steering implementation, HiL, T2)"
+  },
+  "arithmetic_check": {
+    "stage_a": "77 + 2895 = 2972; 2895 - 27 - 3 = 2865; 2972 + 59 = 3031",
+    "screening": "77 + 27 + 59 + 3 = 166; 166 - 81 = 85; 85 - 55 = 30; 30 - 2 = 28",
+    "totals": "2865 + 81 + 2 + 28 + 55 = 3031"
+  },
+  "post_search_updates": {
+    "recovery_2026_12_09": "Two SAVGS-relevant reports recovered (Yu et al. 2018 PALS quarter-car; Feng et al. 2023 PALS mu-synthesis preprint) and adjudicated eligible 2026-12-20 (included as S-26/S-27).",
+    "automation_rescan_2026_12_20": "Broadened keyword re-scan of all 2,868 automation-excluded titles: 545 title-level hits re-examined; 543 exclusions re-confirmed with documented reasons; 3 records recovered into title/abstract screening (2 sought-not-retrieved: Kavitha et al. 2019, Roethof et al. 2016; 1 excluded E1: R-2854). Demonstrated automation-gate false negatives: 2 records not retrieved.",
+    "update_search_2026_12_20": "Dated re-execution of the six Crossref queries and two arXiv queries with saved payloads (data/raw_search_exports/UPDATE_2026-12-20/); 21 post-cutoff Crossref records, none bearing suspension geometry-actuation titles; not ingested per the cutoff rule.",
+    "retrieval_2026_12_26": "The 15 previously unretrieved SAVGS-relevant reports were reassessed (DOI and bibliographic verification, legal retrieval attempts, abstract/metadata assessment). One open-access report was legally retrieved (Feny es et al. 2022, VGS steering implementation; SZTAKI repository accepted manuscript) and adjudicated eligible, included as S-28 (T2, contextual). Thirteen reports remain unretrieved with documented reasons; one report (Edelmann & Plochl 2011) was found not to meet the intervention criterion on abstract-level reassessment. See supplementary/S10."
+  },
+  "automation_triage_audit": {
+    "who_made_final_decisions": "All four authors participated collaboratively in title/abstract and full-text eligibility decisions. AI-assisted screening (candidate decision records and record organisation) was followed by human verification against the eligibility criteria. A. Gandomi assessed the records co-authored by M. Masih-Tehrani under a documented conflict-of-interest recusal. No independent duplicate screening was performed and no inter-rater agreement statistic is reported.",
+    "stage_a_accounting": "3,031 unique post-deduplication records: 77 kept by the automation triage, 2,895 flagged ineligible; 27 flagged records were recovered by the targeted gap audit (automation_check_27.csv), 3 by the December 2026 keyword re-scan (automation_rescan_final.csv), and 59 SUP-02 records were ingested after Stage A ran; 2,865 flagged records remained excluded and were never reviewer-screened.",
+    "automation_gap_audit_27": {
+      "records_checked": 27,
+      "ids": "all 27 listed in data/automation_check_27.csv",
+      "selection_procedure": "targeted audit of borderline families (PALS lineage and borderline VGS/AGCS items) - a targeted spot-check, not a probability sample; no filter-sensitivity estimate is claimed",
+      "outcomes": "all 27 recovered into the title/abstract screening set"
+    },
+    "automation_rescan_2026_12_20": {
+      "what": "Broadened-vocabulary keyword re-scan of the titles of all 2,868 automation-excluded records; every one of the 545 hits carries a reviewer disposition in audit/automation_rescan_final.csv. This is a transparency re-check by a single authorized reviewer; it is NOT a dual re-screening and it does NOT yield a filter-sensitivity estimate.",
+      "demonstrated_false_negatives": "2 records (Kavitha et al. 2019; Roethof et al. 2016) passed title/abstract criteria but were never retrieved; they are disclosed in the manuscript's Limitations and Table 5.",
+      "script": "scripts/stage_a_gate_reconstruction.py (rule reconstruction fitted to the preserved kept/flagged split; 72/77 kept records reproduced)"
+    },
+    "keyword_rescan_of_automation_exclusions": {
+      "what": "Programmatic keyword re-scan of titles (and abstracts where present) of the 2,868 automation-excluded records (keyword_rescan_excluded_titles.csv), superseded in coverage by the 2026-12-20 broadened re-scan; a transparency aid only.",
+      "script": "scripts/rebuild_canonical_flow.py; scripts/stage_a_gate_reconstruction.py"
+    },
+    "false_negative_control": "No false-negative rate or sensitivity estimate is available. The December 2026 re-scan identified two concrete false negatives (title-level) among the automation exclusions; both reports remain unretrieved, so neither enters the synthesis."
+  }
+}
