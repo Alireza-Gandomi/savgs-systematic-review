@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below; the archival DOI is added when Zenodo mints it."
+title: "SAVGS systematic review: reproducibility package for a systematic review of series active variable geometry suspension"
+type: software
+authors:
+  - family-names: Gandomi
+    given-names: Alireza
+    orcid: "https://orcid.org/0009-0008-8394-2234"
+    affiliation: School of Automotive Engineering, Iran University of Science and Technology
+  - family-names: Masih-Tehrani
+    given-names: Masoud
+    orcid: "https://orcid.org/0000-0002-2936-7565"
+    affiliation: Vehicle Dynamical Systems Research Laboratory, School of Automotive Engineering, Iran University of Science and Technology
+  - family-names: Makrooni
+    given-names: Pooria
+    orcid: "https://orcid.org/0009-0000-8234-2730"
+    affiliation: School of Automotive Engineering, Iran University of Science and Technology
+  - family-names: Bakhtiarani
+    given-names: Sahand
+    orcid: "https://orcid.org/0009-0006-3425-0827"
+    affiliation: School of Automotive Engineering, Iran University of Science and Technology
+repository-code: "https://github.com/Alireza-Gandomi/savgs-systematic-review"
+abstract: "Reproducibility package for the systematic review 'Series active variable geometry suspension (SAVGS): a systematic review of mechanical architectures, modeling, actuation, control, optimization, and experimental validation', prepared for PLOS ONE. It contains the record-level disposition data for the reviewer-screened records, the screening and retrieval logs, the extraction (S4) dataset, the appraisal codebook and aggregates, the reassessment of the 15 previously unretrieved reports, retained search-export reports, figure sources, analysis and validation scripts, and validation outputs."
+keywords:
+  - series active variable geometry suspension
+  - SAVGS
+  - systematic review
+  - vehicle suspension
+  - geometry actuation
+  - PRISMA 2020
+  - reproducibility
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-26"
